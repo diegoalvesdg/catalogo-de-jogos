@@ -1,0 +1,33 @@
+<h2>Lista de Jogos</h2>
+
+<table>
+<tr class="cabecalho">
+<th>Nome</th>
+<th>Gênero</th>
+<th>Preço</th>
+<th>Ações</th>
+<th>Marcar como Concluído</th>
+
+</tr>
+
+{{#each games}}
+<tr>
+<td>{{nome}}</td>
+<td>{{genero}}</td>
+<td>R$ {{preco}}</td>
+<td>
+<a class="btn-edit" href="/edit/{{id}}">EDITAR</a>
+<a class="btn-delete" href="/delete/{{id}}">EXCLUIR</a>
+</td>
+<td>
+    <form action="/toggle-jogado/{{id}}" method="POST">
+        {{#if jogado}}
+            <button class="btn-toggle check">✔</button>
+        {{else}}
+            <button class="btn-toggle mark">Jogado</button>
+        {{/if}}
+    </form>
+</td>
+</tr>
+{{/each}}
+</table>

@@ -1,0 +1,7 @@
+<h2>Editar Jogo</h2>
+<form action="/edit/{{game.id}}" method="POST" class="form">
+<input type="text" name="nome" value="{{game.nome}}" required>
+<input type="text" name="genero" value="{{game.genero}}" required>
+<input type="number" name="preco" value="{{game.preco}}" required>
+<button type="submit" class="btn-save">Salvar Alterações</button>
+</form>

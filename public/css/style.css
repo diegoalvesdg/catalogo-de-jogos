@@ -1,0 +1,168 @@
+body {
+    background: #202020;
+    color: #fff;
+    font-family: Arial;
+    padding: 20px;
+    text-align: center;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+
+nav a {
+    margin-right: 15px;
+    color: #00aaff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    transition: 0, 8s;
+    color: #fff;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+nav form.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav form.search-bar input {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+nav form.search-bar button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  background: #00aaff;
+  color: white;
+  cursor: pointer;
+}
+
+nav form.search-bar button:hover {
+  background: #0088cc;
+}
+
+
+table {
+    background-color: #1a1a1a;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+
+table th,
+table td {
+    border: 1px solid #555;
+    padding: 12px;
+    text-align: center;
+}
+
+.cabecalho {
+    background-color: #2d2d2d;
+}
+
+.btn-edit {
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn-edit:hover {
+    transition: 0, 8s;
+    color: rgb(0, 157, 0);
+}
+
+
+.btn-delete {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.btn-delete:hover {
+    transition: 0, 8s;
+    color: red;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 0 auto;
+}
+
+.form input {
+    margin-bottom: 10px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-save {
+    padding: 10px;
+    background: #00aaff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+}
+
+.btn-save:hover {
+    transition: 0,8s;
+    background-color: #0088cc;
+}
+
+.btn-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    font-size: 18px;
+   
+}
+
+.btn-toggle.mark:hover {
+    transition: 0, 8s;
+    color: #00cc44;
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-bar input {
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+}
+
+.search-bar button {
+  padding: 8px 12px;
+  background-color: #00aaff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background-color: #0088cc;
+}
